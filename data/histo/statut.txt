@@ -1,4 +1,4 @@
 jours à télécharger : 1 (20 min max par exécution)
-échelle des prix : 1000 (premier jour 2026-12-03, premier prix 3641.915)
-premier fichier : 2026-12-03 de 2026-12-03 00:00:00+00:00 à 2026-12-03 23:59:00+00:00 UTC, 1440 minutes
+échelle des prix : 1000 (premier jour 2026-12-04, premier prix 3728.125)
+premier fichier : 2026-12-04 de 2026-12-04 00:00:00+00:00 à 2026-12-04 23:59:00+00:00 UTC, 1440 minutes
 jours ajoutés : 1 ; jours sans données : 0 ; erreurs : 0 ; reste à télécharger : 0
