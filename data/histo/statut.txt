@@ -1,4 +1,4 @@
-jours à télécharger : 2 (20 min max par exécution)
-erreur 2026-12-16 : HTTP 503
-erreur 2026-12-17 : HTTP 503
-jours ajoutés : 0 ; jours sans données : 0 ; erreurs : 2 ; reste à télécharger : 2
+jours à télécharger : 3 (20 min max par exécution)
+échelle des prix : 1000 (premier jour 2026-12-16, premier prix 3694.85)
+premier fichier : 2026-12-16 de 2026-12-16 00:00:00+00:00 à 2026-12-16 23:59:00+00:00 UTC, 1440 minutes
+jours ajoutés : 3 ; jours sans données : 0 ; erreurs : 0 ; reste à télécharger : 0
