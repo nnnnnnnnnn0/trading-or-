@@ -1,39 +1,39 @@
 # Classement cumulé des stratégies (paper trading 5 min)
 
-Du 2026-11-09 au 2026-12-21 23:55 UTC (30 jours de bourse). **Aucune conclusion avant au moins 100 ordres par stratégie, t ≥ 2 et Deflated Sharpe ≥ 0,95.** Avec 28 stratégies, quelques-unes sembleront bonnes par chance : compare toujours au **témoin hasard** (n° 0).
+Du 2026-11-09 au 2026-12-23 23:55 UTC (32 jours de bourse). **Aucune conclusion avant au moins 100 ordres par stratégie, t ≥ 2 et Deflated Sharpe ≥ 0,95.** Avec 28 stratégies, quelques-unes sembleront bonnes par chance : compare toujours au **témoin hasard** (n° 0).
 
 R = risque d'un trade (2 × ATR). « R net » = après frais de base (0,02 %) ; « R stress » = frais de 0,05 %. Compte fictif de 10 000 $, risque 50 $ par ordre.
 
 | N° | Stratégie | Famille | Ordres | Par jour de bourse | Gagnants | R brut moyen (sans frais) | R net moyen | t | R net cumulé | R stress cumulé | Gain net $ | Deflated Sharpe (28 essais) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 17 | Cassure avec volume | tendance | 46 | 1,5 | 50 % | 0,380 | 0,299 | 1,4 | 13,7 | 8,1 | 687 | 0,27 |
-| 11 | Cassure ouverture Londres | tendance | 50 | 1,7 | 48 % | 0,266 | 0,179 | 0,9 | 9,0 | 2,4 | 448 | 0,13 |
-| 2 | Repli sur EMA 50 | tendance | 102 | 3,4 | 47 % | 0,236 | 0,150 | 1,1 | 15,3 | 2,2 | 764 | 0,17 |
-| 13 | Cassure de la veille | tendance | 36 | 1,2 | 44 % | 0,181 | 0,114 | 0,5 | 4,1 | 0,5 | 204 | 0,06 |
-| 6 | Ichimoku nuage | tendance | 120 | 4,0 | 43 % | 0,194 | 0,111 | 0,9 | 13,3 | -1,7 | 663 | 0,12 |
-| 15 | Compression Bollinger | tendance | 62 | 2,1 | 44 % | 0,208 | 0,108 | 0,6 | 6,7 | -2,6 | 334 | 0,08 |
-| 4 | Supertrend 10x3 | tendance | 118 | 3,9 | 40 % | 0,127 | 0,044 | 0,4 | 5,1 | -9,6 | 257 | 0,04 |
-| 9 | Heikin-Ashi | tendance | 251 | 8,4 | 43 % | 0,118 | 0,038 | 0,5 | 9,5 | -20,8 | 474 | 0,06 |
-| 5 | Donchian 48 | tendance | 135 | 4,5 | 44 % | 0,104 | 0,025 | 0,2 | 3,4 | -12,6 | 169 | 0,03 |
-| 12 | Cassure ouverture New York | tendance | 47 | 1,6 | 40 % | 0,067 | 0,012 | 0,1 | 0,5 | -3,4 | 27 | 0,02 |
-| 1 | EMA 9/21 | tendance | 109 | 3,6 | 40 % | 0,091 | 0,008 | 0,1 | 0,9 | -12,7 | 43 | 0,02 |
-| 0 | Témoin hasard | tendance | 73 | 2,4 | 42 % | 0,082 | -0,003 | -0,0 | -0,2 | -9,5 | -9 | 0,02 |
-| 19 | RSI 2 Connors | retour | 166 | 5,5 | 60 % | 0,068 | -0,014 | -0,2 | -2,4 | -22,9 | -120 | 0,01 |
-| 16 | Momentum ROC 12 | tendance | 209 | 7,0 | 42 % | 0,064 | -0,018 | -0,2 | -3,7 | -29,3 | -186 | 0,01 |
+| 17 | Cassure avec volume | tendance | 48 | 1,5 | 50 % | 0,385 | 0,302 | 1,5 | 14,5 | 8,5 | 725 | 0,28 |
+| 11 | Cassure ouverture Londres | tendance | 51 | 1,6 | 49 % | 0,271 | 0,184 | 1,0 | 9,4 | 2,7 | 469 | 0,14 |
+| 2 | Repli sur EMA 50 | tendance | 103 | 3,2 | 48 % | 0,253 | 0,166 | 1,2 | 17,1 | 3,8 | 857 | 0,21 |
+| 15 | Compression Bollinger | tendance | 64 | 2,0 | 44 % | 0,217 | 0,115 | 0,7 | 7,4 | -2,5 | 368 | 0,08 |
+| 6 | Ichimoku nuage | tendance | 124 | 3,9 | 44 % | 0,191 | 0,107 | 0,9 | 13,2 | -2,5 | 661 | 0,12 |
+| 13 | Cassure de la veille | tendance | 37 | 1,2 | 43 % | 0,149 | 0,081 | 0,4 | 3,0 | -0,8 | 149 | 0,04 |
+| 4 | Supertrend 10x3 | tendance | 120 | 3,8 | 40 % | 0,133 | 0,049 | 0,4 | 5,9 | -9,3 | 294 | 0,05 |
+| 1 | EMA 9/21 | tendance | 112 | 3,5 | 41 % | 0,115 | 0,032 | 0,2 | 3,5 | -10,5 | 177 | 0,04 |
+| 9 | Heikin-Ashi | tendance | 260 | 8,1 | 43 % | 0,108 | 0,026 | 0,3 | 6,8 | -25,0 | 342 | 0,04 |
+| 5 | Donchian 48 | tendance | 141 | 4,4 | 43 % | 0,089 | 0,010 | 0,1 | 1,3 | -15,5 | 67 | 0,02 |
+| 0 | Témoin hasard | tendance | 73 | 2,3 | 42 % | 0,082 | -0,003 | -0,0 | -0,2 | -9,5 | -9 | 0,02 |
+| 12 | Cassure ouverture New York | tendance | 48 | 1,5 | 40 % | 0,045 | -0,011 | -0,1 | -0,5 | -4,5 | -25 | 0,02 |
+| 19 | RSI 2 Connors | retour | 171 | 5,3 | 60 % | 0,064 | -0,019 | -0,3 | -3,2 | -24,4 | -159 | 0,01 |
+| 16 | Momentum ROC 12 | tendance | 217 | 6,8 | 41 % | 0,045 | -0,037 | -0,4 | -8,1 | -34,9 | -406 | 0,01 |
+| 3 | MACD 12-26-9 | tendance | 193 | 6,0 | 43 % | 0,041 | -0,038 | -0,4 | -7,2 | -29,9 | -362 | 0,01 |
+| 27 | Avalement | retour | 44 | 1,4 | 57 % | 0,046 | -0,042 | -0,3 | -1,9 | -7,7 | -93 | 0,01 |
+| 8 | Parabolic SAR | tendance | 214 | 6,7 | 41 % | 0,035 | -0,045 | -0,5 | -9,7 | -35,3 | -484 | 0,01 |
 | 7 | ADX/DI 14 | tendance | 37 | 1,2 | 43 % | 0,031 | -0,046 | -0,2 | -1,7 | -5,9 | -85 | 0,01 |
-| 8 | Parabolic SAR | tendance | 206 | 6,9 | 40 % | 0,026 | -0,054 | -0,6 | -11,1 | -35,6 | -553 | 0,00 |
-| 3 | MACD 12-26-9 | tendance | 187 | 6,2 | 42 % | 0,020 | -0,058 | -0,7 | -10,9 | -32,8 | -544 | 0,00 |
-| 27 | Avalement | retour | 43 | 1,4 | 56 % | 0,030 | -0,059 | -0,5 | -2,5 | -8,3 | -127 | 0,01 |
-| 18 | RSI 14 | retour | 110 | 3,7 | 55 % | -0,006 | -0,077 | -1,0 | -8,4 | -20,0 | -421 | 0,00 |
-| 25 | Z-score 50 | retour | 150 | 5,0 | 55 % | -0,015 | -0,097 | -1,4 | -14,5 | -32,9 | -725 | 0,00 |
-| 24 | VWAP 2 écarts-types | retour | 123 | 4,1 | 56 % | -0,014 | -0,099 | -1,3 | -12,1 | -27,7 | -606 | 0,00 |
-| 26 | MFI 14 | retour | 57 | 1,9 | 53 % | -0,025 | -0,103 | -0,9 | -5,9 | -12,5 | -293 | 0,00 |
-| 20 | Retour Bollinger | retour | 223 | 7,4 | 55 % | -0,033 | -0,113 | -2,0 | -25,3 | -52,1 | -1264 | 0,00 |
-| 14 | Keltner 20x2 | tendance | 145 | 4,8 | 37 % | -0,035 | -0,117 | -1,1 | -17,0 | -34,9 | -850 | 0,00 |
-| 23 | Williams %R 14 | retour | 399 | 13,3 | 52 % | -0,058 | -0,141 | -3,3 | -56,3 | -105,7 | -2813 | 0,00 |
-| 21 | Stochastique 14-3-3 | retour | 251 | 8,4 | 51 % | -0,070 | -0,152 | -2,8 | -38,1 | -68,7 | -1903 | 0,00 |
-| 22 | CCI 20 | retour | 324 | 10,8 | 50 % | -0,094 | -0,176 | -3,7 | -56,9 | -96,8 | -2847 | 0,00 |
-| 10 | Aroon 25 | tendance | 118 | 3,9 | 31 % | -0,175 | -0,258 | -2,4 | -30,4 | -45,1 | -1522 | 0,00 |
-| 28 | Pivots de la veille | retour | 27 | 0,9 | 33 % | -0,435 | -0,506 | -3,3 | -13,7 | -16,5 | -683 | — |
+| 14 | Keltner 20x2 | tendance | 150 | 4,7 | 39 % | 0,002 | -0,082 | -0,8 | -12,2 | -31,0 | -612 | 0,00 |
+| 18 | RSI 14 | retour | 114 | 3,6 | 54 % | -0,012 | -0,083 | -1,1 | -9,4 | -21,6 | -472 | 0,00 |
+| 24 | VWAP 2 écarts-types | retour | 127 | 4,0 | 56 % | -0,018 | -0,102 | -1,3 | -13,0 | -29,1 | -648 | 0,00 |
+| 26 | MFI 14 | retour | 59 | 1,8 | 53 % | -0,035 | -0,113 | -1,0 | -6,6 | -13,5 | -332 | 0,00 |
+| 25 | Z-score 50 | retour | 157 | 4,9 | 54 % | -0,036 | -0,119 | -1,8 | -18,7 | -38,2 | -935 | 0,00 |
+| 20 | Retour Bollinger | retour | 230 | 7,2 | 54 % | -0,041 | -0,122 | -2,2 | -28,2 | -56,1 | -1409 | 0,00 |
+| 23 | Williams %R 14 | retour | 408 | 12,8 | 52 % | -0,061 | -0,144 | -3,4 | -58,6 | -109,3 | -2928 | 0,00 |
+| 21 | Stochastique 14-3-3 | retour | 262 | 8,2 | 51 % | -0,073 | -0,155 | -3,0 | -40,6 | -72,8 | -2031 | 0,00 |
+| 22 | CCI 20 | retour | 331 | 10,3 | 50 % | -0,099 | -0,181 | -3,9 | -60,0 | -100,9 | -2998 | 0,00 |
+| 10 | Aroon 25 | tendance | 122 | 3,8 | 32 % | -0,153 | -0,237 | -2,2 | -28,9 | -44,4 | -1447 | 0,00 |
+| 28 | Pivots de la veille | retour | 28 | 0,9 | 36 % | -0,392 | -0,465 | -3,1 | -13,0 | -16,0 | -650 | — |
 
 Un bon backtest ne prouve rien sur l'avenir ; un mauvais est une information utile.
